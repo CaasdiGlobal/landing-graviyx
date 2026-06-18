@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "secondary-fixed-dim": "#b7c8e1",
+          "primary-container": "#0066ff",
+          "background": "#f7f9fb",
+          "primary": "#0050cb",
+          "error": "#ba1a1a",
+          "surface": "#f7f9fb",
+          "on-error": "#ffffff",
+          "secondary-fixed": "#d3e4fe",
+          "outline-variant": "#c2c6d8",
+          "on-tertiary-fixed": "#002113",
+          "on-surface-variant": "#424656",
+          "surface-container-low": "#f2f4f6",
+          "outline": "#727687",
+          "on-primary-fixed": "#001849",
+          "on-secondary": "#ffffff",
+          "on-tertiary-fixed-variant": "#005236",
+          "tertiary-container": "#008259",
+          "surface-container-highest": "#e0e3e5",
+          "on-primary-container": "#f8f7ff",
+          "on-tertiary": "#ffffff",
+          "surface-dim": "#d8dadc",
+          "on-tertiary-container": "#e1ffec",
+          "surface-variant": "#e0e3e5",
+          "tertiary-fixed": "#6ffbbe",
+          "on-background": "#191c1e",
+          "tertiary": "#006645",
+          "surface-container": "#eceef0",
+          "inverse-surface": "#2d3133",
+          "inverse-primary": "#b3c5ff",
+          "primary-fixed": "#dae1ff",
+          "primary-fixed-dim": "#b3c5ff",
+          "on-secondary-fixed-variant": "#38485d",
+          "secondary-container": "#d0e1fb",
+          "on-primary-fixed-variant": "#003fa4",
+          "error-container": "#ffdad6",
+          "surface-bright": "#f7f9fb",
+          "secondary": "#505f76",
+          "on-secondary-container": "#54647a",
+          "inverse-on-surface": "#eff1f3",
+          "on-primary": "#ffffff",
+          "surface-container-lowest": "#ffffff",
+          "on-error-container": "#93000a",
+          "surface-container-high": "#e6e8ea",
+          "tertiary-fixed-dim": "#4edea3",
+          "surface-tint": "#0054d6",
+          "on-secondary-fixed": "#0b1c30",
+          "on-surface": "#191c1e"
+        },
+        borderRadius: {
+          DEFAULT: "0.25rem",
+          lg: "0.5rem",
+          xl: "1.5rem",
+          full: "9999px"
+        },
+        fontFamily: {
+          headline: ["Inter"],
+          display: ["Inter"],
+          body: ["Inter"],
+          label: ["Inter"]
+        }
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Inter', sans-serif; }
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .glass-panel { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(20px); }
+  .hero-gradient { background: radial-gradient(circle at top right, #e0e3e5 0%, #f7f9fb 70%); }
+  .cta-gradient { background: linear-gradient(135deg, #0050cb 0%, #0066ff 100%); }
+</style>
+</head>
+<body class="bg-surface text-on-surface">
+<nav class="bg-[#f7f9fb]/80 dark:bg-slate-900/80 backdrop-blur-xl shadow-sm dark:shadow-none docked full-width top-0 sticky z-50">
+  <div class="flex justify-between items-center w-full px-8 py-4 max-w-[1440px] mx-auto">
+    <div class="flex items-center gap-3">
+      <img alt="Graviyx Logo" class="h-9 w-9 object-contain" src="/images/graviyx-logo.svg"/>
+      <span class="text-2xl font-bold tracking-tighter text-[#191c1e] dark:text-white">Graviyx</span>
+    </div>
+    <div class="flex items-center gap-4">
+      <button class="font-medium tracking-tight text-sm text-slate-600 dark:text-slate-400 hover:bg-[#f2f4f6] dark:hover:bg-slate-800 transition-all px-4 py-2 rounded-full" onclick="redirectToSignIn()">Sign In</button>
+      <button class="bg-primary text-white font-medium tracking-tight text-sm px-6 py-2.5 rounded-full duration-200 ease-in-out active:scale-95 shadow-sm" onclick="redirectToSignIn()">Create Account</button>
+    </div>
+  </div>
+</nav>
+<main>
+  <section class="hero-gradient pt-24 pb-32 px-8">
+    <div class="max-w-[1440px] mx-auto flex flex-col items-center text-center">
+      <!-- <span class="font-semibold tracking-widest text-primary uppercase mb-6">B2B ENTERPRISE INFRASTRUCTURE</span> -->
+      <h1 class="text-[4rem] font-extrabold tracking-tighter leading-[1.1] mb-8 max-w-4xl text-on-surface">Build for <span class="text-primary"> Business.</span></h1>
+      <p class="text-xl text-on-surface-variant max-w-2xl mb-12">Source products, find manufacturers, connect with verified suppliers</p>
+      <div class="flex flex-col sm:flex-row items-center gap-4">
+        <button class="cta-gradient text-white px-8 py-4 rounded-full font-bold shadow-lg hover:brightness-110 transition-all uppercase tracking-wide" onclick="redirectToSignIn()">Create RFQ</button>
+        <button class="bg-white text-primary px-8 py-4 rounded-full font-bold shadow-sm border border-outline-variant hover:bg-surface-container-low transition-all uppercase tracking-wide" onclick="redirectToSignIn()">Explore Products</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="px-8 -mt-16 relative z-10">
+    <div class="max-w-[1440px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-6">
+      <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/5 hover:translate-y-[-4px] transition-all">
+        <div class="bg-primary-container/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 text-primary">
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">description</span>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Custom RFQs</h3>
+        <p class="text-sm text-on-surface-variant mb-6">Create tailored requirement briefs with precise specs, timelines, and vendor criteria.</p>
+        <span class="text-xs font-bold text-primary tracking-widest uppercase flex items-center gap-2">Build RFQ Templates <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/5 hover:translate-y-[-4px] transition-all">
+        <div class="bg-tertiary-container/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 text-tertiary">
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">monitoring</span>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Analytics</h3>
+        <p class="text-sm text-on-surface-variant mb-6">Track spend patterns, supplier performance, and cycle efficiency with live dashboards.</p>
+        <span class="text-xs font-bold text-primary tracking-widest uppercase flex items-center gap-2">View Insights <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/5 hover:translate-y-[-4px] transition-all">
+        <div class="bg-primary-container/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 text-primary">
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+        </div>
+        <h3 class="text-xl font-bold mb-2">Connect with Procurement</h3>
+        <p class="text-sm text-on-surface-variant mb-6">Collaborate directly with procurement teams for approvals, clarifications, and faster closures.</p>
+        <span class="text-xs font-bold text-primary tracking-widest uppercase flex items-center gap-2">Open Procurement Desk <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm border border-outline-variant/5 hover:translate-y-[-4px] transition-all">
+        <div class="bg-tertiary-container/10 w-12 h-12 rounded-lg flex items-center justify-center mb-6 text-tertiary">
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">psychology</span>
+        </div>
+        <h3 class="text-xl font-bold mb-2">AI Integrated</h3>
+        <p class="text-sm text-on-surface-variant mb-6">Use AI-assisted recommendations for vendor discovery, risk checks, and quote optimization.</p>
+        <span class="text-xs font-bold text-primary tracking-widest uppercase flex items-center gap-2">Launch AI Assistant <span class="material-symbols-outlined text-sm">arrow_forward</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-8">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="flex justify-between items-end mb-16">
+        <div>
+          <h2 class="text-3xl font-bold tracking-tight mb-4">Products in B2B Marketplace</h2>
+          <p class="text-on-surface-variant">Live products currently available in your B2B catalog.</p>
+        </div>
+        <button class="bg-surface-container-high px-6 py-3 rounded-full font-bold text-sm" onclick="redirectToSignIn()">View All Products</button>
+      </div>
+      <div id="b2b-product-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-8"></div>
+    </div>
+  </section>
+
+  <script>
+    const redirectToSignIn = () => {
+      const target = "/signup";
+      if (window.top && window.top !== window) {
+        window.top.location.href = target;
+        return;
+      }
+      window.location.href = target;
+    };
+
+    (function () {
+      const container = document.getElementById("b2b-product-grid");
+      if (!container) return;
+      const params = new URLSearchParams(window.location.search);
+      const apiBase = (params.get("apiBase") || "").trim();
+
+      const toApiUrl = (path) => {
+        if (!path.startsWith("/")) return path;
+        if (!apiBase) return path;
+
+        let normalizedPath = path;
+        if (apiBase.endsWith("/api") && normalizedPath.startsWith("/api/")) {
+          normalizedPath = normalizedPath.slice(4);
+        }
+
+        if (apiBase.endsWith("/") && normalizedPath.startsWith("/")) {
+          normalizedPath = normalizedPath.slice(1);
+        }
+
+        return `${apiBase}${normalizedPath}`;
+      };
+
+      const esc = (value) => String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/\"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+
+      const formatInr = (value) => {
+        const n = Number(value);
+        if (!Number.isFinite(n) || n <= 0) return "Price on request";
+        return `INR ${new Intl.NumberFormat("en-IN").format(n)}`;
+      };
+
+      const getImage = (p) => {
+        if (Array.isArray(p.images) && p.images.length > 0) return p.images[0];
+        if (Array.isArray(p.colorOptions) && p.colorOptions[0] && p.colorOptions[0].image) return p.colorOptions[0].image;
+        return "https://via.placeholder.com/300x300?text=Product";
+      };
+
+      const toCard = (p) => {
+        const name = p.productName || p.title || p.name || "Product";
+        const brand = p.brand || p.supplier || "B2B Supplier";
+        const desc = p.shortDescription || p.description || "Available in our B2B product catalog.";
+        const minPrice = p.minPricePerUnit ?? p.minPrice ?? p.price;
+        const maxPrice = p.maxPricePerUnit ?? p.maxPrice;
+        const moq = p.minOrderQuantity ? `${p.minOrderQuantity} ${p.supplyUnit || "units"}` : (p.moq || "-");
+        const priceText = (Number(minPrice) > 0 && Number(maxPrice) > 0)
+          ? `${formatInr(minPrice)} - ${formatInr(maxPrice).replace("INR ", "")}`
+          : formatInr(minPrice);
+        const productLink = p.productId ? `/products/${encodeURIComponent(p.productId)}` : "/products";
+
+        return `
+          <div class="bg-surface-container-low p-8 rounded-xl">
+            <div class="flex items-start gap-4 mb-6">
+              <div class="w-16 h-16 bg-surface-container-lowest rounded-xl flex items-center justify-center border border-outline-variant/15 overflow-hidden">
+                <img alt="${esc(name)}" class="w-full h-full object-cover" src="${esc(getImage(p))}"/>
+              </div>
+              <div class="min-w-0">
+                <h4 class="font-bold text-lg leading-tight text-on-surface">${esc(name)}</h4>
+                <p class="text-xs text-on-surface-variant mt-1">${esc(brand)}</p>
+              </div>
+            </div>
+            <p class="text-sm text-on-surface-variant mb-6">${esc(desc)}</p>
+            <div class="grid grid-cols-2 gap-4 mb-6">
+              <div class="bg-surface-container-lowest p-4 rounded-lg">
+                <p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest mb-1">Price</p>
+                <p class="text-base font-bold text-on-surface">${esc(priceText)}</p>
+              </div>
+              <div class="bg-surface-container-lowest p-4 rounded-lg">
+                <p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-widest mb-1">MOQ</p>
+                <p class="text-base font-bold text-on-surface">${esc(moq)}</p>
+              </div>
+            </div>
+            <a href="${esc(productLink)}" class="text-xs font-bold text-primary tracking-widest uppercase flex items-center gap-2">View Product <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+          </div>
+        `;
+      };
+
+      const renderLoading = () => {
+        container.innerHTML = new Array(3).fill(`
+          <div class="bg-surface-container-low p-8 rounded-xl animate-pulse">
+            <div class="h-16 w-16 bg-surface-container-high rounded-xl mb-6"></div>
+            <div class="h-5 bg-surface-container-high rounded w-2/3 mb-3"></div>
+            <div class="h-4 bg-surface-container-high rounded w-1/2 mb-6"></div>
+            <div class="h-4 bg-surface-container-high rounded w-full mb-2"></div>
+            <div class="h-4 bg-surface-container-high rounded w-5/6 mb-6"></div>
+            <div class="h-20 bg-surface-container-high rounded"></div>
+          </div>
+        `).join("");
+      };
+
+      const renderFallback = () => {
+        container.innerHTML = `
+          <div class="col-span-1 lg:col-span-3 text-center py-12 bg-surface-container-low rounded-xl">
+            <p class="text-on-surface-variant">Unable to load products right now. Please check back shortly.</p>
+          </div>
+        `;
+      };
+
+      const loadProducts = async () => {
+        renderLoading();
+        try {
+          const endpoints = Array.from(new Set([toApiUrl("/api/products"), "/api/products"]));
+          let list = [];
+
+          for (const endpoint of endpoints) {
+            try {
+              const res = await fetch(endpoint);
+              if (!res.ok) continue;
+
+              const payload = await res.json();
+              list = Array.isArray(payload)
+                ? payload
+                : (Array.isArray(payload?.products) ? payload.products : []);
+
+              if (list.length) break;
+            } catch (_) {
+              // Keep trying remaining endpoints.
+            }
+          }
+
+          if (!list.length) {
+            renderFallback();
+            return;
+          }
+
+          container.innerHTML = list.slice(0, 3).map(toCard).join("");
+        } catch (_) {
+          renderFallback();
+        }
+      };
+
+      loadProducts();
+    })();
+  </script>
+
+  <section class="bg-surface-container-low py-32 px-8 overflow-hidden">
+    <div class="max-w-[1440px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+        <div class="relative">
+          <div class="bg-surface-container-lowest p-8 rounded-xl shadow-2xl relative z-10 border border-outline-variant/5">
+            <div class="flex justify-between items-center mb-8">
+              <h4 class="font-bold">Cost Forecasting Model</h4>
+              <span class="text-xs bg-tertiary-container/10 text-tertiary px-2 py-1 rounded">Projected Trend</span>
+            </div>
+            <div class="h-48 w-full flex items-end gap-2 mb-4">
+              <div class="bg-outline-variant/20 flex-1 h-[40%] rounded-t-sm"></div>
+              <div class="bg-outline-variant/20 flex-1 h-[55%] rounded-t-sm"></div>
+              <div class="bg-outline-variant/20 flex-1 h-[45%] rounded-t-sm"></div>
+              <div class="bg-primary flex-1 h-[65%] rounded-t-sm shadow-lg shadow-primary/20"></div>
+              <div class="bg-primary flex-1 h-[80%] rounded-t-sm shadow-lg shadow-primary/20"></div>
+              <div class="bg-primary flex-1 h-[95%] rounded-t-sm shadow-lg shadow-primary/20"></div>
+              <div class="bg-primary-container flex-1 h-[75%] rounded-t-sm opacity-50"></div>
+            </div>
+            <div class="flex justify-between text-[10px] text-outline font-bold tracking-widest uppercase">
+              <span>Q1 24</span>
+              <span>Q2 24</span>
+              <span>Q3 24 (Live)</span>
+              <span>Forecast</span>
+            </div>
+          </div>
+          <div class="absolute -top-12 -left-12 w-48 h-48 bg-primary/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div>
+          <span class="font-semibold tracking-widest text-primary uppercase mb-6 block">Intelligence Layer</span>
+          <h2 class="text-4xl font-bold tracking-tight leading-tight mb-6">Predictive Analytics for Volatile Markets</h2>
+          <p class="text-lg text-on-surface-variant mb-8 leading-relaxed">
+            Our architecture doesn't just record transactions; it anticipates fluctuations. Utilize ML-driven lead time projections and material cost forecasting to secure your margins before the market shifts.
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-center gap-3 font-medium"><span class="material-symbols-outlined text-primary">analytics</span> Dynamic Risk Scoring</li>
+            <li class="flex items-center gap-3 font-medium"><span class="material-symbols-outlined text-primary">history</span> Historical Price Anchoring</li>
+            <li class="flex items-center gap-3 font-medium"><span class="material-symbols-outlined text-primary">auto_graph</span> Demand Shaping Insights</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center mt-40">
+        <div class="order-2 lg:order-1">
+          <span class="font-semibold tracking-widest text-tertiary uppercase mb-6 block">Assurance Framework</span>
+          <h2 class="text-4xl font-bold tracking-tight leading-tight mb-6">Automated Global Compliance</h2>
+          <p class="text-lg text-on-surface-variant mb-8 leading-relaxed">
+            Navigate the complexities of cross-border procurement with Graviyx's automated regulatory engine. We handle the paperwork, certifications, and trade compliance so your logistics remain frictionless.
+          </p>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-surface-container-lowest p-6 rounded-xl">
+              <p class="text-3xl font-black text-on-surface mb-2">120+</p>
+              <p class="text-xs text-on-surface-variant uppercase font-bold tracking-widest">Regions Covered</p>
+            </div>
+            <div class="bg-surface-container-lowest p-6 rounded-xl">
+              <p class="text-3xl font-black text-on-surface mb-2">0</p>
+              <p class="text-xs text-on-surface-variant uppercase font-bold tracking-widest">Compliance Errors</p>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 lg:order-2 bg-white p-2 rounded-xl shadow-xl overflow-hidden border border-outline-variant/15">
+          <img alt="Global Compliance Interface" class="w-full h-auto rounded-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATQnB-cvqOO6ta7FxvfksB1nKh_pJtjLxcts3Ot1MtXwU46E-Iv--v0R7Q2tlAa0AJuUaiW5NxzA6b2hDFf-w8vOx5KPtWHCphW0mEMai1aFcrj4PuqYgzrJsZJnUCL4RhdOVmQzgNoaLdhN3zNj1_cBeAx4YnO3984VPe3bWVi4kSBtdVaKG56vRGQ-poRp4lli_ld4NvYXz8KUxD3t_fM9XF7NYwTmW_n1bubAp9OHRV6R89Vd8Fvx5nCNHoECGoCkoAHh_-gUqp"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-8">
+    <div class="max-w-[1440px] mx-auto cta-gradient rounded-xl p-16 md:p-24 relative overflow-hidden flex flex-col items-center text-center">
+      <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
+        <svg height="100%" preserveAspectRatio="none" viewBox="0 0 100 100" width="100%">
+          <path d="M0 0 L100 0 L100 100 L0 100 Z" fill="none" stroke="white" stroke-dasharray="1 2" stroke-width="0.1"></path>
+        </svg>
+      </div>
+      <h2 class="text-4xl md:text-6xl font-black text-white tracking-tighter mb-8 z-10">Ready to Scale Your <br/> Enterprise Sourcing?</h2>
+      <p class="text-white/80 text-xl max-w-2xl mb-12 z-10 font-medium">Deploy the Enterprise Core framework today and gain total visibility over your procurement architecture.</p>
+      <div class="flex flex-col md:flex-row gap-4 z-10">
+        <button class="bg-white text-primary px-10 py-5 rounded-full font-black text-lg shadow-xl hover:scale-105 transition-all">Get Started with Enterprise Core</button>
+        <button class="border-2 border-white/30 text-white px-10 py-5 rounded-full font-bold text-lg hover:bg-white/10 transition-all backdrop-blur-sm">Request Private Demo</button>
+      </div>
+      <p class="mt-8 text-white/60 text-xs uppercase tracking-widest font-bold z-10">Trusted by Global 500 Procurement Leaders</p>
+    </div>
+  </section>
+</main>
+<footer class="bg-[#f7f9fb] dark:bg-slate-950 w-full border-t border-[#c2c6d8]/15">
+  <div class="flex flex-col md:flex-row justify-between items-center px-12 py-8 w-full">
+    <div class="flex items-center gap-2 mb-6 md:mb-0">
+      <span class="text-lg font-black text-[#191c1e] dark:text-white">Graviyx</span>
+      <span class="text-[10px] bg-outline-variant/20 px-2 py-0.5 rounded font-bold">B2B MARKETPLACE</span>
+    </div>
+    <div class="flex gap-8 mb-6 md:mb-0">
+      <a class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-[#191c1e] hover:underline transition-all" href="#">Terms</a>
+      <a class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-[#191c1e] hover:underline transition-all" href="#">Privacy</a>
+      <a class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-[#191c1e] hover:underline transition-all" href="#">Support</a>
+      <a class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500 hover:text-[#191c1e] hover:underline transition-all" href="#">Contact</a>
+    </div>
+    <p class="text-xs uppercase tracking-widest text-slate-500 dark:text-slate-500">© 2024 Graviyx. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
